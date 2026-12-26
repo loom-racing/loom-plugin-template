@@ -60,7 +60,7 @@ The module subscribes asynchronously, so wait for it before feeding frames:
 
 ```nix
 # flake inputs
-loom-plugin-template.url = "git+ssh://git@github.com/loom-racing/loom-plugin-template";
+loom-plugin-template.url = "github:loom-racing/loom-plugin-template";
 
 # NixOS or Home Manager
 services.loom.plugins = [ inputs.loom-plugin-template.packages.${system}.default ];
@@ -79,3 +79,7 @@ If `go.sum` changed, also update `vendorHash` in `flake.nix`:
 3. Copy the `got:` hash it prints into `vendorHash`.
 
 The hash only covers external dependencies, not loom itself.
+
+## Licence
+
+[MIT](LICENSE). In your own plugin, put your name in `LICENSE` or choose another licence.
