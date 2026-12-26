@@ -80,6 +80,10 @@ If `go.sum` changed, also update `vendorHash` in `flake.nix`:
 
 The hash only covers external dependencies, not loom itself.
 
+## Contributing
+
+Pull requests to this template are closed. For bugs and ideas, please [open an issue](https://github.com/loom-racing/loom-plugin-template/issues). Remove this section in your own plugin.
+
 ## Licence
 
 [MIT](LICENSE). In your own plugin, put your name in `LICENSE` or choose another licence.
