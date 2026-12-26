@@ -2,7 +2,7 @@ module github.com/loom-racing/loom-plugin-template
 
 go 1.27.4
 
-require github.com/loom-racing/loom v0.0.0-20261221203349-f7eea2c14bd4
+require github.com/loom-racing/loom v0.0.0-20261226203710-fde3ee7196f9
 
 require (
 	github.com/BurntSushi/toml v1.6.0 // indirect

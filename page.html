@@ -1,0 +1,7 @@
+<!-- Links are relative: loom serves this page under /m/<module name>/. -->
+<div x-data="{ options: {} }" x-init="options = await (await fetch('options')).json()">
+  <h1 class="page-title">My device</h1>
+  <div class="card">
+    <p>CAN port <span class="code" x-text="options.port"></span>, status signal <span class="code" x-text="options.status"></span></p>
+  </div>
+</div>

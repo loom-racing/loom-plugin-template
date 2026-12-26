@@ -71,6 +71,9 @@ func newDevice(decode sdk.DecodeFunc) (sdk.Module, error) {
 // Returning an error makes loom restart the module with backoff.
 func (d *device) Run(ctx context.Context, h sdk.Host) error {
 	port := h.CAN(d.opts.Port)
+	if err := h.ServePage(d.page()); err != nil {
+		h.Log().Warn("no page", "err", err) // e.g. an older loom; the device still works
+	}
 
 	commands, err := h.Subscribe(d.opts.Command)
 	if err != nil {

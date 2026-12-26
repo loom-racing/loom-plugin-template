@@ -7,7 +7,8 @@ lives in its own repository.
 The example module `mydevice.control` shows the common car-part pattern:
 - a periodic **keepalive** frame that keeps the device awake,
 - a bus signal (0..1) sent as a **command** frame,
-- a **status** frame published as a signal.
+- a **status** frame published as a signal,
+- a small **page** in loom's UI (`page.go`, `page.html`).
 
 Replace it with your device.
 
