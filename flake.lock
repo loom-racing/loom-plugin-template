@@ -44,17 +44,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1798317430,
-        "narHash": "sha256-3HEybQmYQq1KObCxrBjE+lWUzSIDjLW/UsCfi21uerU=",
-        "ref": "plugin-pages",
-        "rev": "fde3ee7196f95c77ac1bcfe069b7e78fb4ebc661",
-        "revCount": 25,
-        "type": "git",
-        "url": "ssh://git@github.com/loom-racing/loom"
+        "lastModified": 1798317781,
+        "narHash": "sha256-3odpSGTvi/OrierFIowCzwp5EC7O6pEXYG2UeMgGBEc=",
+        "owner": "loom-racing",
+        "repo": "loom",
+        "rev": "aed2779a97440a7b04d3050e5bc0cf0ed975ac03",
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "ssh://git@github.com/loom-racing/loom"
+        "owner": "loom-racing",
+        "repo": "loom",
+        "type": "github"
       }
     },
     "nixpkgs": {

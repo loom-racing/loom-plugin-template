@@ -7,18 +7,10 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    env:
-      GOPRIVATE: github.com/loom-racing/*
-      # loom is private: add a fine-grained token with read access to
-      # loom-racing/loom as the repository secret LOOM_READ_TOKEN.
-      LOOM_READ_TOKEN: ${{ secrets.LOOM_READ_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-      - name: Access private loom module
-        if: env.LOOM_READ_TOKEN != ''
-        run: git config --global url."https://x-access-token:${LOOM_READ_TOKEN}@github.com/".insteadOf "https://github.com/"
       - run: go vet ./...
       - run: go test -race ./...

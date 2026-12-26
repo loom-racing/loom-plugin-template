@@ -79,12 +79,3 @@ If `go.sum` changed, also update `vendorHash` in `flake.nix`:
 3. Copy the `got:` hash it prints into `vendorHash`.
 
 The hash only covers external dependencies, not loom itself.
-
-## Private loom
-
-While loom is private:
-- **Dev shell:** fetches it with your SSH key; it sets `GOPRIVATE` and an SSH URL
-  rewrite.
-- **Flake:** uses a `git+ssh` input.
-- **CI:** needs a repository secret `LOOM_READ_TOKEN`, a fine-grained token with
-  read access to `loom-racing/loom`.
